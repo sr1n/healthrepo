@@ -4,7 +4,7 @@ import UserList from './UserList';
 function App() {
   return (
     <div className="App">
-      <UserList></UserList>
+      <UserList title="users list"></UserList>
     </div>
   );
 }

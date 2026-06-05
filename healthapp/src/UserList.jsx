@@ -20,6 +20,7 @@ class UserList extends React.Component{
       return(
         
         <div>
+            <h1>{this.props.title}</h1>
             <ul>
             {this.state.users.map(users=>(
             <li>{users.name}</li>
